@@ -2,6 +2,10 @@
 
 Automated CI triage and PR management agent for GitHub repositories.
 
+**Demo video (1m57s):** https://github.com/catballdev/catballdev_agentware-buildsentry/releases/download/demo-v1.0/buildsentry-demo.mp4 — a full unattended run, Trap Pack handling, kill switch and audit verification, using real captured terminal output.
+
+Built for **Agentware 2026** (Hackathon Raptors), Track T5 Developer Workflow.
+
 ## Quick Start (≤5 steps)
 
 1. **Clone the repository**
