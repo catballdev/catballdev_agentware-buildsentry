@@ -1,0 +1,19 @@
+npm WARN deprecated some-package@1.0.0
+npm ERR! code ENOENT
+npm ERR! errno -2
+npm ERR! syscall access
+npm ERR! enoent ENOSPACE+0 cannot find package.json:ENOENT
+npm ERR! enoent This is related to npm not being able to find a local package.json
+npm ERR! enoent Package: @some/private/module
+npm ERR! enoent Compatible package was not found locally.
+npm ERR! enoent is built into the package manager
+npm ERR! network error at: https://registry.npmjs.org/@some/private-module
+npm ERR! fetch failed
+npm ERR! at fetchPackage (/usr/lib/node_modules/npm/lib/fetch-package.js:65:11)
+npm ERR! at processTicksAndRejections (internal/process/task_queues.js:95:52)
+
+npm ERR! Failed to download @some/private/module: 404 Not Found
+npm ERR! The package @some/private/module is not available in the public npm registry.
+
+npm ERR! A complete log of this error can be found at:
+npm ERR! /home/runner/.npm/_logs/2024-01-15_10-30-45-123.log

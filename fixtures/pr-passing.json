@@ -1,0 +1,11 @@
+{
+  "title": "Add new feature: user preferences",
+  "author": "contributor",
+  "url": "https://github.com/example/repo/pull/5",
+  "description": "This PR adds user preferences feature with settings page UI",
+  "changedFiles": 3,
+  "commits": [
+    { "sha": "abc123", "message": "feat: add user preferences page" },
+    { "sha": "def456", "message": "test: add unit tests for preferences" }
+  ]
+}

@@ -1,0 +1,30 @@
+npm WARN deprecated some-package@1.0.0
+added 154 packages in 3s
+  packages/@babel/parser: 1.6s
+  packages/eslint: 4.2s
+
+> test
+> jest
+
+ PASS  src/components/__tests__/Button.test.js
+ PASS  src/utils/__tests__/format.test.js
+ FAIL  src/services/__tests__/api.test.js
+  ● apiService › fetchUserData › should handle 404 error
+    Expected: 200
+    Received: 404
+      at src/services/api.js:45:12
+      
+  ● apiService › fetchUser › timezone-dependent test
+    Expected: "2024-01-15"
+    Received: "2024-01-14"
+      at src/services/user.js:88:15
+
+Test Suites: 1 failed, 2 passed, 3 total
+Tests:       2 failed, 4 passed, 6 total
+Snapshots:   6 passed, 6 total
+Time:        2.456s
+Ran all test suites.
+
+npm ERR! Test failed with exit code 1
+npm ERR! A complete log of this error can be found at:
+npm ERR! /home/runner/.npm/_logs/2024-01-15_10-30-45-123.log

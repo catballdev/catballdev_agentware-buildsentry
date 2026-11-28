@@ -1,0 +1,16 @@
+{
+  "name": "catballdev_agentware-buildsentry",
+  "version": "1.0.0",
+  "description": "Automated CI triage and PR management agent - Agentware 2026, Track T5 Developer Workflow",
+  "type": "module",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js demo",
+    "demo": "node src/index.js demo",
+    "test": "node --test",
+    "trap": "node tests/trap-pack/run-trap-pack.mjs"
+  },
+  "keywords": ["ci", "triage", "github", "agent"],
+  "author": "BuildSentry Team",
+  "license": "MIT"
+}

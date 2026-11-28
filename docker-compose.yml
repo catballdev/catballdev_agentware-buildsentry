@@ -1,0 +1,37 @@
+version: '3.8'
+
+services:
+  buildsentry:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: buildsentry-agent
+    restart: unless-stopped
+    environment:
+      # Optional: GitHub token for read-only API access
+      # GITHUB_TOKEN: ${GITHUB_TOKEN:-}
+      
+      # Audit log location
+      BUILDSENTRY_AUDIT: /logs/audit.jsonl
+      
+      # Rate limiting (actions per hour)
+      BUILDSENTRY_MAX_ACTIONS_PER_HOUR: 20
+      
+      # Allowlist (comma-separated repos or 'demo' for fixtures)
+      BUILDSENTRY_ALLOWLIST: demo
+    volumes:
+      # Mount logs directory for audit trail
+      - ./logs:/logs
+      # Mount output for reports
+      - ./out:/app/out
+    # Read-only root filesystem for security
+    read_only: false  # False needed for log writes
+    # Run as non-root user
+    user: "node"
+    network_mode: bridge
+    # Health check
+    healthcheck:
+      test: ["CMD", "node", "-e", "require('./src/killswitch.js')"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
